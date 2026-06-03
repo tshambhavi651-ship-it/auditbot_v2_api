@@ -1,0 +1,51 @@
+# AuditBot Flask + Groq Requirements
+# Install: pip install -r requirements.txt
+
+# ── Flask ──────────────────────────────────────────────────
+Flask>=3.0.0
+python-dotenv>=1.0.0
+
+# ── Groq API (replaces Anthropic) ─────────────────────────
+groq>=0.9.0
+
+# ── (Optional) Legacy Claude support ─────────────────────
+# anthropic>=0.25.0
+
+# ── Word document (for prompt ingestion) ──────────────────
+python-docx>=1.1.0
+
+# ── Azure ─────────────────────────────────────────────────
+azure-identity>=1.16.0
+azure-mgmt-subscription>=3.1.1
+azure-mgmt-keyvault>=10.3.0
+azure-mgmt-storage>=21.1.0
+azure-mgmt-sql>=3.0.1
+azure-mgmt-compute>=30.0.0
+azure-mgmt-network>=25.0.0
+azure-mgmt-monitor>=6.0.0
+azure-mgmt-authorization>=4.0.0
+azure-mgmt-security>=6.0.0
+azure-mgmt-containerservice>=28.0.0
+azure-keyvault-keys>=4.9.0
+azure-keyvault-secrets>=4.8.0
+azure-storage-blob>=12.19.0
+
+# ── AWS ───────────────────────────────────────────────────
+boto3>=1.34.0
+
+# ── GCP ───────────────────────────────────────────────────
+google-auth>=2.29.0
+google-cloud-kms>=2.21.0
+google-cloud-storage>=2.16.0
+google-cloud-logging>=3.10.0
+
+# ── Reports ───────────────────────────────────────────────
+pandas>=2.2.0
+openpyxl>=3.1.2
+reportlab>=4.1.0
+Pillow>=10.0.0
+
+# ── Utilities ─────────────────────────────────────────────
+requests>=2.31.0
+watchdog>=4.0.0
+plyer>=2.1.0
